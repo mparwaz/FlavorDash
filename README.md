@@ -5,21 +5,23 @@ FlavorDash is a modern, responsive React Native mobile application built for foo
 ---
 
 ## 📱 Project Overview
-* **App Title:** FlavorDash
-* **Student Name:** Muhammad Parwaz
-* **Program:** Software Development Diploma, Bow Valley College
-* **Course:** React Native App Development — Final Term Project
+- **App Title:** FlavorDash
+- **Program:** Software Development Diploma, Bow Valley College
+- **Course:** React Native App Development — Final Term Project
+- **Team Members & Responsibilities:**
+  - **Muhammad Parwaz** — Core navigation setup (`App.js`), **Home Screen** (`HomeScreen.js` — search bar and quick categories), and **Recipe List Screen** (`ListScreen.js` — `FlatList` recipe results).
+  - **Mark Angelo Genetia** — **Recipe Details Screen** (`DetailsScreen.js` — meal image, ingredient checklist, and cooking instructions), **TheMealDB API** integration via Axios (`async/await`), and testing/QA.
 
 ---
 
 ## 🛠️ Tech Stack & Technical Features
-* **Framework:** React Native (Expo)
-* **API Integration:** Axios (`async/await`) fetching live data from **TheMealDB API**
-* **Navigation:** `@react-navigation/native` (Stack Navigator for seamless screen transitions)
-* **Layout & Styling:** StyleSheet utilizing Flexbox (`flexDirection`, `justifyContent`, `alignItems`, `padding`, `margin`) for cross-device responsiveness
-* **State Management:** React Hooks (`useState`, `useEffect`) and custom hooks
-* **Performance:** Optimized `FlatList` component for rendering dynamic recipe lists
-* **UI Enhancements:** Expo Vector Icons (`Ionicons`) and responsive remote image components
+- **Framework:** React Native (Expo)
+- **API Integration:** Axios (`async/await`) fetching live data from **TheMealDB API**
+- **Navigation:** `@react-navigation/native` (Stack Navigator for seamless screen transitions)
+- **Layout & Styling:** StyleSheet utilizing Flexbox (`flexDirection`, `justifyContent`, `alignItems`, `padding`, `margin`) for cross-device responsiveness
+- **State Management:** React Hooks (`useState`, `useEffect`) and custom hooks
+- **Performance:** Optimized `FlatList` component for rendering dynamic recipe lists
+- **UI Enhancements:** Expo Vector Icons (`Ionicons`) and responsive remote image components
 
 ---
 
