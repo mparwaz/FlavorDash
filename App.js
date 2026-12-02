@@ -3,6 +3,7 @@ import { NavigationContainer } from "@react-navigation/native";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import HomeScreen from "./src/screens/HomeScreen";
 import RecipeListScreen from "./src/screens/RecipeListScreen";
+import RecipeDetailsScreen from "./src/screens/RecipeDetailsScreen";
 
 const Stack = createNativeStackNavigator();
 
@@ -18,6 +19,11 @@ const navigator = () => {
       <Stack.Screen
           name="RecipeList"
           component={RecipeListScreen}
+          options={{ title: "React Native: BVC" }}
+        />
+        <Stack.Screen
+          name="RecipeDetails"
+          component={RecipeDetailsScreen}
           options={{ title: "React Native: BVC" }}
         />
  
