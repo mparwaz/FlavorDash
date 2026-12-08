@@ -57,7 +57,7 @@ const navigator = () => {
 const styles = StyleSheet.create({
   splashContainer: {
     flex: 1,
-    backgroundColor: "#1F242A",
+    backgroundColor: "#10151a",
     justifyContent: "center",
     alignItems: "center",
   },
