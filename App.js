@@ -14,17 +14,17 @@ const navigator = () => {
         <Stack.Screen
           name="Home"
           component={HomeScreen}
-          options={{ title: "React Native: BVC" }}
+          options={{ title: "FlavorDash" }}
         />
       <Stack.Screen
           name="RecipeList"
           component={RecipeListScreen}
-          options={{ title: "React Native: BVC" }}
+          options={{ title: "Recipes" }}
         />
         <Stack.Screen
           name="RecipeDetails"
           component={RecipeDetailsScreen}
-          options={{ title: "React Native: BVC" }}
+          options={{ title: "Recipe Details" }}
         />
  
       </Stack.Navigator>
