@@ -2,7 +2,7 @@
 import { useState } from "react";
 import mealdb from "../apis/TheMealDBAPI";
 
-const useMeals = () => {
+const useMealDB = () => {
   const [meals, setMeals] = useState([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
@@ -48,4 +48,4 @@ const useMeals = () => {
   return [meals, searchMeals, { loading, error, filterMeals }];
 };
 
-export default useMeals;
+export default useMealDB;
